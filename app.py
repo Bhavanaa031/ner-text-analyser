@@ -4,7 +4,7 @@ import spacy
 import html
 
 # Load NLP model
-nlp = spacy.load("en_core_web_sm")
+nlp = spacy.load("en_core_web_md")
 
 # Add custom organization rule for KIT
 if "entity_ruler" not in nlp.pipe_names:
